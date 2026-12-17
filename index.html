@@ -21,7 +21,7 @@
             const ruffle = window.RufflePlayer.newest();
             const player = ruffle.createPlayer();
             document.body.appendChild(player);
-            player.load("game.swf");
+            player.load("https://ycukensearch.github.io/yarost-soldata-game/game.swf");
         };
         s.onerror = () => {
             document.getElementById("msg").textContent = "Ошибка загрузки Ruffle";
